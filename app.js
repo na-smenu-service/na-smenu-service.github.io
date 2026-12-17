@@ -14,19 +14,15 @@
     // sub1..sub4). curl check 2026-12-11: ya.cc silently drops query params,
     // redirect stays referral_campaign_eda_3 either way, so params are useless
     // and only risk breaking a future ya.cc tail. leadlane.ru keeps sub1..sub4.
-    'yandex-eda': 'https://ya.cc/t/VH_vgboWBJZ78g',
-    'yandex-lavka': 'https://lavka.yandex.ru/about/stat_kuryerom',
-    'samokat': 'https://vacancy.samokat.ru/',
-    'vkusvill': 'https://vkusvill.ru/job/',
-    'burger-king': 'https://burgerkingrus.ru/rabota',
-    'qlean': 'https://leadlane.ru/click/8b90bbb55cdcae7a801a8fed2df67a32'
+    'yandex-eda': 'https://order.zaim-srochno24.ru/click/819b9e733fab2f8b3b726ddcc366b75e',
+    'yandex-lavka': 'https://order.zaim-srochno24.ru/click/393d4487351b3063de08a8510ea26aa3',
+        'vkusvill': 'https://order.zaim-srochno24.ru/click/7dfca2f0d3c7e235808c53524fc4269b',
+        'qlean': 'https://leadlane.ru/click/8b90bbb55cdcae7a801a8fed2df67a32'
   };
   const MOSCOW_MAX_RATES = {
     'Яндекс.Еда': { rate: 850, monthlyIncome: 'до 230 000 ₽ / мес' },
     'Яндекс.Лавка': { rate: 750, monthlyIncome: 'до 180 000 ₽ / мес' },
-    'Самокат': { rate: 750, monthlyIncome: 'до 200 000 ₽ / мес' },
     'ВкусВилл': { rate: 800, monthlyIncome: 'до 210 000 ₽ / мес' },
-    'Burger King': { rate: 550, monthlyIncome: 'до 150 000 ₽ / мес' },
     'Qlean': { rate: 700, monthlyIncome: 'до 130 000 ₽ / мес' }
   };
   const PARTNER_OFFERS_CONFIG = {
@@ -43,7 +39,7 @@
         badgePayout: 'Ежедневно',
         badgeEntry: 'Без опыта',
         badgeFormat: 'Велокурьер',
-        url: 'https://ya.cc/t/VH_vgboWBJZ78g'
+        url: 'https://order.zaim-srochno24.ru/click/819b9e733fab2f8b3b726ddcc366b75e'
       },
       {
         name: 'Яндекс.Лавка',
@@ -57,21 +53,7 @@
         badgePayout: 'Ежедневно',
         badgeEntry: 'Без опыта',
         badgeFormat: 'Велокурьер',
-        url: 'https://lavka.yandex.ru/about/stat_kuryerom'
-      },
-      {
-        name: 'Самокат',
-        slug: 'samokat',
-        transport: 'bike',
-        schedule: 'shift',
-        payout: 'weekly',
-        rate: 750,
-        hourlyRate: 750,
-        monthlyIncome: 'до 200 000 ₽ / мес',
-        badgePayout: 'Раз в неделю',
-        badgeEntry: 'Требуются права категории B',
-        badgeFormat: 'На авто',
-        url: 'https://vacancy.samokat.ru/'
+        url: 'https://order.zaim-srochno24.ru/click/393d4487351b3063de08a8510ea26aa3'
       },
       {
         name: 'ВкусВилл',
@@ -85,21 +67,7 @@
         badgePayout: 'Еженедельно',
         badgeEntry: 'ГПХ-оформление',
         badgeFormat: 'В ритейле',
-        url: 'https://vkusvill.ru/job/'
-      },
-      {
-        name: 'Burger King',
-        slug: 'burger-king',
-        transport: 'foot',
-        schedule: 'free',
-        payout: 'daily',
-        rate: 550,
-        hourlyRate: 550,
-        monthlyIncome: 'до 150 000 ₽ / мес',
-        badgePayout: 'Ежедневно',
-        badgeEntry: 'Без опыта',
-        badgeFormat: 'Пеший',
-        url: 'https://burgerkingrus.ru/rabota'
+        url: 'https://order.zaim-srochno24.ru/click/7dfca2f0d3c7e235808c53524fc4269b'
       },
       {
         name: 'Qlean',
@@ -129,7 +97,7 @@
         badgePayout: 'Ежедневно',
         badgeEntry: 'Без опыта',
         badgeFormat: 'Велокурьер',
-        url: 'https://ya.cc/t/VH_vgboWBJZ78g'
+        url: 'https://order.zaim-srochno24.ru/click/819b9e733fab2f8b3b726ddcc366b75e'
       },
       {
         name: 'Яндекс.Лавка',
@@ -143,21 +111,7 @@
         badgePayout: 'Ежедневно',
         badgeEntry: 'Без опыта',
         badgeFormat: 'Велокурьер',
-        url: 'https://lavka.yandex.ru/about/stat_kuryerom'
-      },
-      {
-        name: 'Самокат',
-        slug: 'samokat',
-        transport: 'bike',
-        schedule: 'shift',
-        payout: 'weekly',
-        rate: 750,
-        hourlyRate: 750,
-        monthlyIncome: 'до 200 000 ₽ / мес',
-        badgePayout: 'Раз в неделю',
-        badgeEntry: 'Требуются права категории B',
-        badgeFormat: 'На авто',
-        url: 'https://vacancy.samokat.ru/'
+        url: 'https://order.zaim-srochno24.ru/click/393d4487351b3063de08a8510ea26aa3'
       },
       {
         name: 'ВкусВилл',
@@ -171,21 +125,7 @@
         badgePayout: 'Еженедельно',
         badgeEntry: 'ГПХ-оформление',
         badgeFormat: 'В ритейле',
-        url: 'https://vkusvill.ru/job/'
-      },
-      {
-        name: 'Burger King',
-        slug: 'burger-king',
-        transport: 'foot',
-        schedule: 'free',
-        payout: 'daily',
-        rate: 550,
-        hourlyRate: 550,
-        monthlyIncome: 'до 150 000 ₽ / мес',
-        badgePayout: 'Ежедневно',
-        badgeEntry: 'Без опыта',
-        badgeFormat: 'Пеший',
-        url: 'https://burgerkingrus.ru/rabota'
+        url: 'https://order.zaim-srochno24.ru/click/7dfca2f0d3c7e235808c53524fc4269b'
       },
       {
         name: 'Qlean',
@@ -215,7 +155,7 @@
         badgePayout: 'Ежедневно',
         badgeEntry: 'Без опыта',
         badgeFormat: 'Велокурьер',
-        url: 'https://ya.cc/t/VH_vgboWBJZ78g'
+        url: 'https://order.zaim-srochno24.ru/click/819b9e733fab2f8b3b726ddcc366b75e'
       },
       {
         name: 'Яндекс.Лавка',
@@ -229,21 +169,7 @@
         badgePayout: 'Ежедневно',
         badgeEntry: 'Без опыта',
         badgeFormat: 'Велокурьер',
-        url: 'https://lavka.yandex.ru/about/stat_kuryerom'
-      },
-      {
-        name: 'Самокат',
-        slug: 'samokat',
-        transport: 'bike',
-        schedule: 'shift',
-        payout: 'weekly',
-        rate: 750,
-        hourlyRate: 750,
-        monthlyIncome: 'до 200 000 ₽ / мес',
-        badgePayout: 'Раз в неделю',
-        badgeEntry: 'Требуются права категории B',
-        badgeFormat: 'На авто',
-        url: 'https://vacancy.samokat.ru/'
+        url: 'https://order.zaim-srochno24.ru/click/393d4487351b3063de08a8510ea26aa3'
       },
       {
         name: 'ВкусВилл',
@@ -257,22 +183,8 @@
         badgePayout: 'Еженедельно',
         badgeEntry: 'ГПХ-оформление',
         badgeFormat: 'В ритейле',
-        url: 'https://vkusvill.ru/job/'
+        url: 'https://order.zaim-srochno24.ru/click/7dfca2f0d3c7e235808c53524fc4269b'
       },
-      {
-        name: 'Burger King',
-        slug: 'burger-king',
-        transport: 'foot',
-        schedule: 'free',
-        payout: 'daily',
-        rate: 550,
-        hourlyRate: 550,
-        monthlyIncome: 'до 150 000 ₽ / мес',
-        badgePayout: 'Ежедневно',
-        badgeEntry: 'Без опыта',
-        badgeFormat: 'Пеший',
-        url: 'https://burgerkingrus.ru/rabota'
-      }
     ]
   };
 
@@ -415,9 +327,7 @@
   const BRAND_COLORS = {
     'Яндекс.Еда': '#FACC15',
     'Яндекс.Лавка': '#3B82F6',
-    'Самокат': '#F43F5E',
     'ВкусВилл': '#10B981',
-    'Burger King': '#F97316',
     'Qlean': '#06B6D4'
   };
 
@@ -498,6 +408,18 @@
     }
   }
 
+  // Tab title follows the selected city (index.html hardcodes Сочи as the
+  // no-JS fallback; once JS runs, the user's ?city= must be reflected here).
+  const CITY_TITLES = {
+    msk: 'НА СМЕНУ — подработка в Москве',
+    spb: 'НА СМЕНУ — подработка в Санкт-Петербурге',
+    sochi: 'НА СМЕНУ — подработка в Сочи'
+  };
+  function updateDocumentTitle(cityKey) {
+    const title = CITY_TITLES[cityKey];
+    if (title) document.title = title;
+  }
+
   // Curator banner: always visible yellow banner announcing a fast start in the selected city
   const CURATOR_CITY_NAMES = { msk: 'Москве', spb: 'Санкт-Петербурге', sochi: 'Сочи' };
 
@@ -510,7 +432,7 @@
   }
 
   // Delivery offers where transport mode affects the achievable rate
-  const COURIER_OFFERS = ['Яндекс.Еда', 'Яндекс.Лавка', 'Самокат'];
+  const COURIER_OFFERS = ['Яндекс.Еда', 'Яндекс.Лавка'];
   const TRANSPORT_MULTIPLIERS = { foot: 0.85, bike: 1.0, car: 1.15 };
 
   // Offers available in the calculator for a city (Qlean hidden in Сочи like the cards)
@@ -607,6 +529,9 @@
 
     // Sync header custom city dropdown (trigger label + selected item/check)
     syncHeaderCityDropdown(normalizedCity);
+
+    // Document title under the selected city
+    updateDocumentTitle(normalizedCity);
 
     // Update curator banner
     updateCuratorBanner(normalizedCity);
@@ -874,6 +799,7 @@
   const displayCity = normalizeCity(state.city);
   populateCalcOffers(displayCity);
   renderOfferCards(displayCity, 'all', '');
+  updateDocumentTitle(displayCity);
   updateCuratorBanner(displayCity);
   updateCalculator();
 })();
